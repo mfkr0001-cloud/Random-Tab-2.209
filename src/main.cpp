@@ -16,7 +16,7 @@ class $modify(MyLevelSearchLayer, LevelSearchLayer) {
 		auto quickSearchMenu = getChildByIDRecursive("quick-search-menu");
 		if (!quickSearchMenu) return true;
 
-		auto randomButtonSprite = SearchButton::create("GJ_longBtn04_001.png", "Random", 0.5f, "GJ_sFollowedIcon_001.png");
+		auto randomButtonSprite = SearchButton::create("GJ_longBtn04_001.png", "Random", 0.5f, "GJ_sFollowedIcon_001.png", 0.5f);
 		
 		auto randomSprite = CCSprite::create("random.png"_spr);
 
