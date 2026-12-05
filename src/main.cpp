@@ -1,7 +1,6 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/LevelSearchLayer.hpp>
 #include <Geode/modify/LevelBrowserLayer.hpp>
-#include <raydeeux.pages_api/include/PageMenu.h>
 #include "RandomLayer.hpp"
 
 using namespace geode::prelude;
@@ -15,6 +14,7 @@ class $modify(MyLevelSearchLayer, LevelSearchLayer) {
 		auto winSize = CCDirector::get()->getWinSize();
 
 		auto quickSearchMenu = getChildByIDRecursive("quick-search-menu");
+		if (!quickSearchMenu) return true;
 
 		auto randomButtonSprite = SearchButton::create("GJ_longBtn04_001.png", "Random", 0.5f, "GJ_sFollowedIcon_001.png");
 		
@@ -45,7 +45,6 @@ class $modify(MyLevelSearchLayer, LevelSearchLayer) {
 		quickSearchMenu->setPosition({quickSearchMenu->getPosition().x, winSize.height/2 + 28});
 		quickSearchMenu->setLayout(layout);
 
-		static_cast<PageMenu*>(quickSearchMenu)->setPaged(9, PageOrientation::HORIZONTAL, 422);
 	
 		return true;
 	}
