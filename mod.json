@@ -12,21 +12,21 @@
 	"developer": "Alphalaneous",
 	"repository": "https://github.com/Alphalaneous/Random-Tab",
 	"dependencies": {
-		"geode.node-ids" : ">=v1.22.0",
-		"raydeeux.pages_api": ">=1.4.15"
+		"geode.node-ids": ">=v1.22.0"
 	},
 	"description": "Adds a random tab in search!",
 	"resources": {
-        "sprites": [
+		"sprites": [
 			"assets/*"
-        ]
-    },
+		]
+	},
 	"links": {
-        "homepage": "https://linktr.ee/Alphalaneous",
-        "source": "https://github.com/Alphalaneous/Random-Tab",
-        "community": "https://discord.gg/Txn2CA5dHF"
-    },
+		"homepage": "https://linktr.ee/Alphalaneous",
+		"source": "https://github.com/Alphalaneous/Random-Tab",
+		"community": "https://discord.gg/Txn2CA5dHF"
+	},
 	"tags": [
-		"content", "online"
+		"content",
+		"online"
 	]
 }
